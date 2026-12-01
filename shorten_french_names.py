@@ -13,7 +13,7 @@
 
 # ------------------------------------------------------------------------------
 # sys est utilisé pour importer des modules et sortir de l'exécution du script
-#test
+# test
 import sys
 
 # getopt est utilisé pour interpréter les paramètres de la ligne de commande
